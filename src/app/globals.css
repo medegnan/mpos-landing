@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mc-navy: #0d2137;
+  --color-mc-or: #c9a84c;
+  --color-mc-or-fonce: #a68a3b;
+  --color-mc-or-clair: #e5c979;
+  --color-mc-fond: #fbfaf7;
+  --color-mc-fond-pur: #ffffff;
+  --color-mc-fond-grege: #f5f2ea;
+  --color-mc-texte: #1a1a1a;
+  --color-mc-texte-doux: #4a4a4a;
+  --color-mc-texte-mute: #8a8a8a;
+  --color-mc-ligne: #e6e2d8;
+  --radius-mc-sm: 10px;
+  --radius-mc-md: 14px;
+  --radius-mc-lg: 20px;
+  --radius-mc-xl: 28px;
+  --font-mc-titre: "Source Serif 4", Georgia, serif;
+  --font-mc-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mc-chiffre: "SF Pro Display", -apple-system, sans-serif;
+  --shadow-mc-tuile: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(0,0,0,0.04);
+  --shadow-mc-flottant: 0 4px 24px rgba(13,33,55,0.08);
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-mc-ui); color: var(--color-mc-texte); background: var(--color-mc-fond); -webkit-font-smoothing: antialiased; }
+
+.mc-couverture-kicker { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-mc-or-fonce); }
+.mc-couverture-titre { font-family: var(--font-mc-titre); font-size: clamp(2rem, 6vw, 3.75rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; color: var(--color-mc-navy); }
+.mc-couverture-lede { font-size: clamp(1.0625rem, 2.2vw, 1.3125rem); line-height: 1.5; color: var(--color-mc-texte-doux); max-width: 44ch; }
+.mc-chiffre-valeur-md { font-family: var(--font-mc-chiffre); font-size: clamp(3rem, 10vw, 5rem); font-weight: 300; letter-spacing: -0.03em; line-height: 1; color: var(--color-mc-navy); font-variant-numeric: tabular-nums; }
+.mc-chiffre-valeur-sm { font-family: var(--font-mc-chiffre); font-size: 2rem; font-weight: 400; letter-spacing: -0.02em; color: var(--color-mc-navy); font-variant-numeric: tabular-nums; }
+.mc-section-titre { font-family: var(--font-mc-titre); font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 600; letter-spacing: -0.015em; line-height: 1.1; color: var(--color-mc-navy); }
+.mc-section-sous { font-size: 1rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-mc-or-fonce); }
+.mc-tuile { background: var(--color-mc-fond-pur); border-radius: var(--radius-mc-lg); padding: 1.5rem; box-shadow: var(--shadow-mc-tuile); border: 1px solid var(--color-mc-ligne); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.mc-tuile:hover { transform: translateY(-1px); box-shadow: var(--shadow-mc-flottant); }
+.mc-tuile-recommande { border: 2px solid var(--color-mc-or); position: relative; }
+.mc-tuile-recommande::before { content: "RecommandÃ©e"; position: absolute; top: -12px; right: 20px; background: var(--color-mc-or); color: var(--color-mc-navy); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+.mc-bouton-or { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 48px; padding: 0 1.75rem; border-radius: 999px; background: var(--color-mc-or); color: var(--color-mc-navy); font-size: 1rem; font-weight: 600; cursor: pointer; border: none; text-decoration: none; transition: all 0.15s ease; }
+.mc-bouton-or:hover { background: var(--color-mc-or-fonce); }
+.mc-bouton-navy-ligne { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 48px; padding: 0 1.75rem; border-radius: 999px; background: transparent; color: var(--color-mc-navy); font-size: 1rem; font-weight: 600; border: 1.5px solid var(--color-mc-navy); cursor: pointer; text-decoration: none; transition: all 0.15s ease; }
+.mc-bouton-navy-ligne:hover { background: var(--color-mc-navy); color: var(--color-mc-fond-pur); }
+.mc-chrome-public { background: var(--color-mc-fond-pur); border-bottom: 1px solid var(--color-mc-ligne); position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(180%) blur(20px); }
+.mc-logo { font-family: var(--font-mc-titre); font-weight: 600; letter-spacing: -0.01em; color: var(--color-mc-navy); text-decoration: none; }
+.mc-bandeau-navy { background: var(--color-mc-navy); color: var(--color-mc-fond-pur); }
+.mc-bandeau-navy .mc-section-titre, .mc-bandeau-navy .mc-couverture-titre { color: var(--color-mc-fond-pur); }
+.mc-bandeau-navy .mc-section-sous { color: var(--color-mc-or-clair); }
+.mc-trait-or { width: 48px; height: 2px; background: var(--color-mc-or); border-radius: 1px; }
+*:focus-visible { outline: 2px solid var(--color-mc-or); outline-offset: 3px; border-radius: 4px; }
+.mc-conteneur { width: 100%; max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: clamp(1rem, 4vw, 2rem); padding-right: clamp(1rem, 4vw, 2rem); }
+
+.mc-texte-legal h2 { margin-top: 2rem; margin-bottom: 0.75rem; }
+.mc-texte-legal p { margin: 0.5rem 0; }
+.mc-texte-legal strong { color: var(--color-mc-navy); font-weight: 600; }

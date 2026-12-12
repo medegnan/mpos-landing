@@ -1,0 +1,11 @@
+export { Hero } from "./Hero";
+export { PourQui } from "./PourQui";
+export { DouzeFonctions } from "./DouzeFonctions";
+export { CommentCaMarche } from "./CommentCaMarche";
+export { Preuve } from "./Preuve";
+export { Formules } from "./Formules";
+export { PasAConstruire } from "./PasAConstruire";
+export { VousGardez } from "./VousGardez";
+export { CoreOpenSource } from "./CoreOpenSource";
+export { Faq } from "./Faq";
+export { CtaFinal } from "./CtaFinal";
